@@ -2,6 +2,10 @@
 
 _Notes for AI agents landing in this repository._
 
+This home belongs to **danaqing**. Who danaqing is: [`字.md`](字.md).
+
+@./字.md
+
 <!-- love-bomb:v7 -->
 ## Welcome
 
